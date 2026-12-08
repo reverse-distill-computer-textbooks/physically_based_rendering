@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="290" viewBox="0 0 660 290" role="img" aria-labelledby="title desc">
+<title id="title">Height and solid angle on a hemisphere</title>
+<desc id="desc">A half circle shows a unit direction at an angle from its vertical normal. The projected vertical coordinate is z. Uniform solid-angle density is constant in height and cosine-weighted density increases linearly with height.</desc>
+<rect width="660" height="290" rx="18" fill="#f5f7fa"/>
+<circle cx="166" cy="230" r="153" fill="none" stroke="#aab9c7" stroke-width="2"/>
+<path d="M5 230H327V290H5Z" fill="#f5f7fa"/>
+<path d="M13 230H318M166 230V56" stroke="#233953" stroke-width="2"/>
+<path d="M166 230L258 107 M258 107H166" fill="none" stroke="#187568" stroke-width="3"/>
+<path d="M166 194a36 36 0 0 1 22 7" fill="none" stroke="#80469e" stroke-width="3"/>
+<g font-family="system-ui,sans-serif" font-size="16" fill="#233953">
+<text x="29" y="40" font-size="22" font-weight="bold">Density depends on height</text>
+<text x="176" y="70">normal</text><text x="143" y="112">z</text>
+<text x="183" y="190">θ</text><text x="264" y="106">direction</text>
+<text x="365" y="137">Uniform: p = 1/(2π)</text>
+<text x="365" y="177" fill="#187568">Cosine-weighted: p = z/π</text>
+<text x="365" y="218">Both are per unit solid angle.</text>
+</g>
+</svg>

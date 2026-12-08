@@ -1,0 +1,122 @@
+[
+  {
+    "file": "chapters/start.md",
+    "title": "How to read this companion",
+    "part": "Start here"
+  },
+  {
+    "file": "chapters/preface.md",
+    "title": "Preface",
+    "part": "Start here"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "1 · Introduction",
+    "part": "Foundations"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "2 · Monte Carlo Integration",
+    "part": "Foundations"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "3 · Geometry and Transformations",
+    "part": "Foundations"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "4 · Radiometry, Spectra, and Color",
+    "part": "Foundations"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "5 · Cameras and Film",
+    "part": "Foundations"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "6 · Shapes",
+    "part": "Geometric and material models"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "7 · Primitives and Intersection Acceleration",
+    "part": "Geometric and material models"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "8 · Sampling and Reconstruction",
+    "part": "Geometric and material models"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "9 · Reflection Models",
+    "part": "Geometric and material models"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Textures and Materials",
+    "part": "Geometric and material models"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Volume Scattering",
+    "part": "Light and transport"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Light Sources",
+    "part": "Light and transport"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Light Transport I: Surface Reflection",
+    "part": "Light and transport"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14 · Light Transport II: Volume Rendering",
+    "part": "Light and transport"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15 · Wavefront Rendering on GPUs",
+    "part": "Implementation and perspective"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "16 · Retrospective and the Future",
+    "part": "Implementation and perspective"
+  },
+  {
+    "file": "chapters/appendix-a.md",
+    "title": "A · Sampling Algorithms",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-b.md",
+    "title": "B · Utilities",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-c.md",
+    "title": "C · Processing the Scene Description",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/references.md",
+    "title": "References and code navigation",
+    "part": "Back matter"
+  },
+  {
+    "file": "chapters/lab-hemisphere.md",
+    "title": "Lab: Sampling the diffuse hemisphere",
+    "part": "Runnable labs"
+  },
+  {
+    "file": "chapters/lab-mixture.md",
+    "title": "Lab: Combine two sampling proposals",
+    "part": "Runnable labs"
+  }
+]
